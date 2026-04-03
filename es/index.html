@@ -100,12 +100,50 @@
 </head>
 <body>
 
+  
+  <!-- Logo Splash Animation -->
+  <style>
+    #logo-splash {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: #1a365d;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.5s ease;
+    }
+    #logo-splash img {
+      width: 240px;
+      max-width: 60vw;
+    }
+    #logo-splash.fade-out {
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+  <div id="logo-splash">
+    <img src="../assets/images/logo-white.png" alt="ARC Law PLLC">
+  </div>
+  <script>
+    (function() {
+      var splash = document.getElementById('logo-splash');
+      if (splash) {
+        setTimeout(function() {
+          splash.classList.add('fade-out');
+          setTimeout(function() { splash.remove(); }, 500);
+        }, 1500);
+      }
+    })();
+  </script>
+
+
   <a class="skip-link" href="#main">Saltar al contenido principal</a>
 
   <!-- Promo bar -->
   <div class="promo-bar">
-    🇪🇸 Se Habla Español &nbsp;|&nbsp; Consulta Inicial Gratuita &nbsp;|&nbsp; Citas Virtuales en Todo el Estado
-    <a href="contacto.html"> Reserve Ahora →</a>
+    <a href="../index.html" style="color:inherit;text-decoration:none;">🇺🇸 We Speak English</a> &nbsp;|&nbsp; Consulta Inicial Gratuita &nbsp;|&nbsp; Citas Virtuales en Todo Florida
+    <a href="https://arclawpllc.cliogrow.com/intake/7bf" target="_blank" rel="noopener"> Reserve Ahora →</a>
   </div>
 
   <!-- Navigation -->
@@ -390,54 +428,20 @@
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
-    <section class="section section--alt" id="reviews" aria-label="Testimonios de clientes">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Opiniones de Clientes</span>
-          <h2>Lo Que Dicen Nuestros Clientes</h2>
-          <p class="lead">Nos enorgullece servir a familias de Florida en uno de los momentos más importantes de sus vidas. Esto es lo que tienen que decir.</p>
-        </div>
-        <div class="testimonials-grid">
-          <div class="testimonial-card">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"ARC Law hizo que el proceso de planificación patrimonial fuera mucho más fácil de lo que esperaba. Aldo explicó todo claramente y todo se hizo de forma virtual, perfecto para nuestro horario tan ocupado."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">M.R.</div>
-              <div class="testimonial-author-info">
-                <strong>María R.</strong>
-                <span>West Palm Beach, FL</span>
-              </div>
-            </div>
-          </div>
-          <div class="testimonial-card">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"Tras el fallecimiento de mi padre, no sabía por dónde empezar con la sucesión. El equipo de ARC Law nos guió en cada paso con paciencia y profesionalismo. Estoy muy agradecido."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">C.T.</div>
-              <div class="testimonial-author-info">
-                <strong>Carlos T.</strong>
-                <span>Boca Raton, FL</span>
-              </div>
-            </div>
-          </div>
-          <div class="testimonial-card">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"Para nuestra familia fue increíblemente importante poder trabajar con un abogado bilingüe. ARC Law fue profesional, cálido y minucioso. Los recomendamos ampliamente a todos los que conocemos."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">L.G.</div>
-              <div class="testimonial-author-info">
-                <strong>Lucía G.</strong>
-                <span>Condado de Palm Beach, FL</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p style="text-align: center; margin-top: 2rem; font-size: 0.875rem; color: var(--color-text-light);">
-          ⭐ Reseñas en Google próximamente. Mientras tanto, <a href="contacto.html">contáctenos directamente</a> — con gusto responderemos sus preguntas.
-        </p>
-      </div>
-    </section>
+    <!-- REVIEWS -->
+    <section class="section section--alt" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Opiniones de Clientes</span>
+      <h2>Lo que dicen nuestros clientes</h2>
+      <p class="lead">Valoramos cada relación con nuestros clientes. Reseñas próximamente.</p>
+    </div>
+    <div style="text-align:center; padding: 2rem;">
+      <p style="color: var(--color-text-light); font-size: 1.1rem;">¿Ha trabajado con ARC Law? Nos encantaría saber de usted.</p>
+      <a href="contacto.html" class="btn btn-outline">Comparta su experiencia</a>
+    </div>
+  </div>
+</section>
 
     <!-- FAQ PREVIEW -->
     <section class="section" id="faq" aria-label="Preguntas frecuentes">
@@ -494,6 +498,8 @@
     <div class="espanol-banner">
       🇺🇸🇪🇸 &nbsp; <span>Se Habla Español</span> — Nuestro equipo habla español. Our team speaks Spanish. &nbsp;
       <a href="contacto.html">Contáctenos hoy →</a>
+      &nbsp;
+      <a href="../index.html" class="btn btn-outline btn-sm" style="margin-left:0.75rem;font-size:0.8rem;padding:0.25rem 0.75rem;border-color:currentColor;color:inherit;">🇺🇸 View in English</a>
     </div>
 
     <!-- FINAL CTA -->

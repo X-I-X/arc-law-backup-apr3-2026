@@ -99,12 +99,50 @@
 </head>
 <body>
 
+  
+  <!-- Logo Splash Animation -->
+  <style>
+    #logo-splash {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: #1a365d;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.5s ease;
+    }
+    #logo-splash img {
+      width: 240px;
+      max-width: 60vw;
+    }
+    #logo-splash.fade-out {
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+  <div id="logo-splash">
+    <img src="assets/images/logo-white.png" alt="ARC Law PLLC">
+  </div>
+  <script>
+    (function() {
+      var splash = document.getElementById('logo-splash');
+      if (splash) {
+        setTimeout(function() {
+          splash.classList.add('fade-out');
+          setTimeout(function() { splash.remove(); }, 500);
+        }, 1500);
+      }
+    })();
+  </script>
+
+
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <!-- Promo bar -->
   <div class="promo-bar">
-    🇺🇸 Se Habla Español &nbsp;|&nbsp; Free Initial Consultation &nbsp;|&nbsp; Virtual Appointments Statewide
-    <a href="contact.html"> Book Now →</a>
+    <a href="es/index.html" style="color:inherit;text-decoration:none;">🇪🇸 Se Habla Español</a> &nbsp;|&nbsp; Free Initial Consultation &nbsp;|&nbsp; Virtual Appointments Statewide
+    <a href="https://arclawpllc.cliogrow.com/intake/7bf" target="_blank" rel="noopener"> Book Now →</a>
   </div>
 
   <!-- Navigation -->
@@ -284,7 +322,12 @@
         </div>
         <div class="grid-2">
           <div class="card pa-card">
-            <img src="assets/images/estate-planning.jpg" alt="Estate planning documents and legal consultation" class="card-img" loading="lazy">
+            <div class="card-img-wrap" style="position:relative;overflow:hidden;border-radius:var(--card-radius) var(--card-radius) 0 0;">
+              <img src="assets/images/estate-planning.jpg" alt="Estate planning documents and legal consultation" class="card-img" loading="lazy" style="display:block;width:100%;height:220px;object-fit:cover;">
+              <div style="position:absolute;inset:0;background:linear-gradient(to bottom, transparent 30%, rgba(26,54,93,0.82) 100%);display:flex;align-items:flex-end;padding:1rem;">
+                <span style="font-size:2.5rem;filter:drop-shadow(0 2px 4px rgba(0,0,0,0.5));">🏠</span>
+              </div>
+            </div>
             <div class="card-body">
               <div class="card-tag">Estate Planning</div>
               <h3>Protect What You've Built</h3>
@@ -372,13 +415,13 @@
             <span class="section-label">About ARC Law</span>
             <h2>Legal Expertise With a Personal Touch</h2>
             <p>
-              ARC Law PLLC was founded by Attorney Aldo C. Rodriguez on a simple belief: every Florida family deserves high-quality estate planning and probate services — delivered on their terms, in their language, on their schedule.
+              ARC Law PLLC was founded by Attorney Aldo C. Rodriguez on a simple belief: every Florida family deserves high-quality estate planning and probate services, delivered on their terms, in their language, on their schedule.
             </p>
             <p>
-              After earning his JD from the University of North Carolina School of Law in 2014, Aldo built deep expertise in estate planning and probate before founding ARC Law. He built the firm to be different: virtual-first, bilingual, and genuinely personalized — because no two families are alike.
+              After earning his JD from the University of North Carolina School of Law in 2014, Aldo built deep expertise in estate planning and probate before founding ARC Law. He built the firm to be different: virtual-first, bilingual, and genuinely personalized, because no two families are alike.
             </p>
             <p>
-              The ARC Law team brings together decades of legal, operational, and paralegal experience. We're a small, close-knit team — which means every client gets real attention, not a case number.
+              The ARC Law team brings together decades of legal, operational, and paralegal experience. We're a small, close-knit team, which means every client gets real attention, not a case number.
             </p>
             <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem;">
               <a href="team.html" class="btn btn-outline">Meet the Full Team →</a>
@@ -389,54 +432,20 @@
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
-    <section class="section section--alt" id="reviews" aria-label="Client testimonials">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Client Reviews</span>
-          <h2>What Our Clients Say</h2>
-          <p class="lead">We're proud to serve Florida families at one of the most important moments in their lives. Here's what they have to say.</p>
-        </div>
-        <div class="testimonials-grid">
-          <div class="testimonial-card">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"ARC Law made the estate planning process so much easier than I expected. Aldo explained everything clearly and the whole thing was done virtually — perfect for our busy schedule."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">M.R.</div>
-              <div class="testimonial-author-info">
-                <strong>Maria R.</strong>
-                <span>West Palm Beach, FL</span>
-              </div>
-            </div>
-          </div>
-          <div class="testimonial-card">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"After my father passed, I had no idea where to start with probate. The team at ARC Law guided us through every step with patience and professionalism. I'm so grateful."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">C.T.</div>
-              <div class="testimonial-author-info">
-                <strong>Carlos T.</strong>
-                <span>Boca Raton, FL</span>
-              </div>
-            </div>
-          </div>
-          <div class="testimonial-card">
-            <div class="testimonial-stars">★★★★★</div>
-            <p class="testimonial-text">"Being able to work with a bilingual attorney was incredibly important to our family. ARC Law was professional, warm, and thorough. We highly recommend them to everyone we know."</p>
-            <div class="testimonial-author">
-              <div class="testimonial-avatar">L.G.</div>
-              <div class="testimonial-author-info">
-                <strong>Lucia G.</strong>
-                <span>Palm Beach County, FL</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p style="text-align: center; margin-top: 2rem; font-size: 0.875rem; color: var(--color-text-light);">
-          ⭐ Reviews coming soon to Google. In the meantime, <a href="contact.html">reach out directly</a> — we'd love to answer your questions.
-        </p>
-      </div>
-    </section>
+    <!-- REVIEWS -->
+    <section class="section section--alt" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Client Reviews</span>
+      <h2>What Our Clients Say</h2>
+      <p class="lead">We value every client relationship. Reviews coming soon.</p>
+    </div>
+    <div style="text-align:center; padding: 2rem;">
+      <p style="color: var(--color-text-light); font-size: 1.1rem;">Have you worked with ARC Law? We'd love to hear from you.</p>
+      <a href="contact.html" class="btn btn-outline">Share Your Experience</a>
+    </div>
+  </div>
+</section>
 
     <!-- FAQ PREVIEW -->
     <section class="section" id="faq" aria-label="Frequently asked questions">
@@ -493,6 +502,8 @@
     <div class="espanol-banner">
       🇺🇸🇪🇸 &nbsp; <span>Se Habla Español</span> — Our team speaks Spanish. Nuestro equipo habla español. &nbsp;
       <a href="contact.html">Contáctenos hoy →</a>
+      &nbsp;
+      <a href="es/index.html" class="btn btn-outline btn-sm" style="margin-left:0.75rem;font-size:0.8rem;padding:0.25rem 0.75rem;border-color:currentColor;color:inherit;">🇪🇸 Ver en Español</a>
     </div>
 
     <!-- FINAL CTA -->
