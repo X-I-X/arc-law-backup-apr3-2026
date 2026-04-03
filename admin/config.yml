@@ -1,0 +1,47 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+site_url: https://www.arclawpllc.com
+display_url: https://www.arclawpllc.com
+logo_url: https://www.arclawpllc.com/assets/images/logo-white.png
+
+collections:
+  - name: "blog"
+    label: "Blog Posts"
+    folder: "blog-posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Author", name: "author", widget: "string", default: "Aldo C. Rodriguez, Esq." }
+      - { label: "Category", name: "category", widget: "select", options: ["Estate Planning", "Probate", "Florida Law", "Firm News"] }
+      - { label: "Summary / Meta Description", name: "description", widget: "text" }
+      - { label: "Featured Image", name: "image", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - name: "pages"
+    label: "Page Content"
+    files:
+      - label: "Homepage"
+        name: "home"
+        file: "_data/home.yml"
+        fields:
+          - { label: "Hero Headline", name: "hero_headline", widget: "string" }
+          - { label: "Hero Subline", name: "hero_sub", widget: "text" }
+      - label: "Team"
+        name: "team"
+        file: "_data/team.yml"
+        fields:
+          - label: "Team Members"
+            name: "members"
+            widget: "list"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Bio", name: "bio", widget: "markdown" }
+              - { label: "Photo", name: "photo", widget: "image" }
