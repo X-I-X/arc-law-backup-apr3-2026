@@ -1,45 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.arclawpllc.com/</loc>
-    <lastmod>2025-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.arclawpllc.com/estate-planning.html</loc>
-    <lastmod>2025-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.arclawpllc.com/probate.html</loc>
-    <lastmod>2025-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.arclawpllc.com/team.html</loc>
-    <lastmod>2025-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.arclawpllc.com/blog.html</loc>
-    <lastmod>2025-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.arclawpllc.com/contact.html</loc>
-    <lastmod>2025-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.arclawpllc.com/privacy.html</loc>
-    <lastmod>2025-01-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.arclawpllc.com/index.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.arclawpllc.com/es/index.html"/><priority>1.0</priority></url>
+  <url><loc>https://www.arclawpllc.com/estate-planning.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.arclawpllc.com/es/planificacion-patrimonial.html"/><priority>0.9</priority></url>
+  <url><loc>https://www.arclawpllc.com/probate.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.arclawpllc.com/es/administracion-testamentaria.html"/><priority>0.9</priority></url>
+  <url><loc>https://www.arclawpllc.com/team.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.arclawpllc.com/es/equipo.html"/><priority>0.7</priority></url>
+  <url><loc>https://www.arclawpllc.com/blog.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.arclawpllc.com/es/blog.html"/><priority>0.6</priority></url>
+  <url><loc>https://www.arclawpllc.com/contact.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.arclawpllc.com/es/contacto.html"/><priority>0.8</priority></url>
+  <url><loc>https://www.arclawpllc.com/privacy.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://www.arclawpllc.com/es/privacidad.html"/><priority>0.3</priority></url>
+  <url><loc>https://www.arclawpllc.com/es/index.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.arclawpllc.com/index.html"/><priority>1.0</priority></url>
+  <url><loc>https://www.arclawpllc.com/es/planificacion-patrimonial.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.arclawpllc.com/estate-planning.html"/><priority>0.9</priority></url>
+  <url><loc>https://www.arclawpllc.com/es/administracion-testamentaria.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.arclawpllc.com/probate.html"/><priority>0.9</priority></url>
+  <url><loc>https://www.arclawpllc.com/es/equipo.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.arclawpllc.com/team.html"/><priority>0.7</priority></url>
+  <url><loc>https://www.arclawpllc.com/es/blog.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.arclawpllc.com/blog.html"/><priority>0.6</priority></url>
+  <url><loc>https://www.arclawpllc.com/es/contacto.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.arclawpllc.com/contact.html"/><priority>0.8</priority></url>
+  <url><loc>https://www.arclawpllc.com/es/privacidad.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.arclawpllc.com/privacy.html"/><priority>0.3</priority></url>
 </urlset>

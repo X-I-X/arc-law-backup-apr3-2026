@@ -1301,6 +1301,38 @@ p:last-child { margin-bottom: 0; }
 }
 .skip-link:focus { top: 0; color: #fff; }
 
+/* --- Language Switcher --- */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 0.5rem;
+}
+.lang-switch a {
+  font-size: 1.35rem;
+  line-height: 1;
+  text-decoration: none;
+  opacity: 0.5;
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+  display: inline-block;
+}
+.lang-switch a:hover {
+  opacity: 1;
+  transform: scale(1.15);
+}
+.lang-switch a.active-lang {
+  opacity: 1;
+  filter: drop-shadow(0 0 3px rgba(196,151,46,0.6));
+}
+@media (max-width: 768px) {
+  .lang-switch {
+    margin-left: 0;
+  }
+  .lang-switch a {
+    font-size: 1.5rem;
+  }
+}
+
 /* --- Clio embed --- */
 .clio-embed-wrapper {
   background: var(--color-bg-alt);
