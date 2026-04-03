@@ -420,7 +420,7 @@ p:last-child { margin-bottom: 0; }
   align-items: center;
   justify-content: center;
   gap: 2.5rem;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
 }
 .trust-item {
   display: flex;
